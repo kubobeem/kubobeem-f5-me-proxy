@@ -1,0 +1,6 @@
+name = "kubobeem-f5-me-proxy"
+main = "src/index.js"
+compatibility_date = "2026-11-10"
+# kubobeem.f5.si/me で www.kubobeem.f5.si（くぁー / kuboes プロフィール）と同じ内容を出すための中継。
+# apex は GitHub Pages の転送ページ、/me は 404 だったため、Worker で /me* を www へ中継している。
+# /me/lab は www の /lab へ対応させ、ページ内の href="/lab" は href="/me/lab" に書き換える。
